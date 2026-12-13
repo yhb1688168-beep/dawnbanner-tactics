@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dawnbanner Tactics — rout the Dusk Raiders</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1c1430; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh;
+         background: radial-gradient(1200px 700px at 50% 30%, #34245c 0%, #1c1430 70%); }
+  #stage { position: relative; }
+  canvas { display: block; border-radius: 14px; box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 3px #4a3673; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="board" width="1280" height="800" aria-label="Dawnbanner Tactics game board"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
